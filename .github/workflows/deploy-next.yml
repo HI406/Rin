@@ -73,6 +73,8 @@ jobs:
           WORKER_CUSTOM_DOMAINS: ${{ vars.WORKER_CUSTOM_DOMAINS }}
           WORKER_CRONS: ${{ vars.WORKER_CRONS }}
           RIN_PLUGINS: ${{ vars.RIN_PLUGINS }}
+          ALLOW_PROD_DEPLOY: ${{ vars.ALLOW_PROD_DEPLOY }}
+          MEDIA_BUCKET_NAME: ${{ vars.MEDIA_BUCKET_NAME }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bun run deploy
 
